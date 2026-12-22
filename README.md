@@ -25,3 +25,5 @@
 **AI disclosure:** AI was used substantially for this translation, with some level of review.
 
 **Found a mistake?** Report it on [GitHub Issues](https://github.com/coutshoko/zato-thai-mod/issues).
+
+![Marina](marina.png)
