@@ -1,0 +1,114 @@
+# English<TAB>Thai for menus.  \n = line break.  A leading ! means: no font tag (the screen's own font is switched instead)
+BACK	ย้อนกลับ
+LOG	บันทึกบทสนทนา
+SKIP	ข้าม
+AUTO	อัตโนมัติ
+SAVE	เซฟ
+Q.SAVE	เซฟด่วน
+Q.LOAD	โหลดด่วน
+SETTINGS	ตั้งค่า
+START	เริ่มเกม
+LOAD	โหลด
+GALLERY	แกลเลอรี
+END REPLAY	จบการเล่นซ้ำ
+TITLE	หน้าแรก
+CREDITS	เครดิต
+CONTROLS	การควบคุม
+QUIT	ออกจากเกม
+RETURN	กลับ
+Version [config.version!t]\n	เวอร์ชัน [config.version!t]\n
+!PAGE {}	หน้า {}
+!AUTO SAVES	เซฟอัตโนมัติ
+!QUICK SAVES	เซฟด่วน
+{#file_time}%A, %B %d %Y, %H:%M	{#file_time}%Aที่ %d %B %Y, %H:%M
+DISPLAY	การแสดงผล
+Window	หน้าต่าง
+Fullscreen	เต็มจอ
+Unseen Text	ข้อความที่ยังไม่อ่าน
+After Choices	หลังตัวเลือก
+Transitions	เอฟเฟกต์เปลี่ยนฉาก
+TEXT SPEED	ความเร็วข้อความ
+AUTO-FORWARD TIME	เวลาเลื่อนอัตโนมัติ
+MUSIC VOLUME	เสียงเพลง
+SFX VOLUME	เสียงเอฟเฟกต์
+VOICE VOLUME	เสียงพากย์
+Test	ทดสอบ
+MUTE ALL	ปิดเสียงทั้งหมด
+The log is empty.	ยังไม่มีบทสนทนา
+Keyboard	คีย์บอร์ด
+Mouse	เมาส์
+Gamepad	จอยเกม
+{b}Space	{b}Spacebar
+{b}Arrow Keys	{b}ปุ่มลูกศร
+{b}Left Click	{b}คลิกซ้าย
+{b}Middle Click	{b}คลิกกลาง
+{b}Right Click	{b}คลิกขวา
+{b}Mouse Wheel Up	{b}เลื่อนล้อเมาส์ขึ้น
+{b}Mouse Wheel Down	{b}เลื่อนล้อเมาส์ลง
+{b}Right Trigger\nA/Bottom Button	{b}ทริกเกอร์ขวา\nปุ่ม A/ปุ่มล่าง
+{b}Left Trigger\nLeft Shoulder	{b}ทริกเกอร์ซ้าย\nปุ่มไหล่ซ้าย
+{b}Right Shoulder	{b}ปุ่มไหล่ขวา
+{b}D-Pad, Sticks	{b}D-Pad, ก้านอนาล็อก
+{b}Start, Guide	{b}ปุ่ม Start, Guide
+{b}Y/Top Button	{b}ปุ่ม Y/ปุ่มบน
+Advances dialogue and activates the interface.	อ่านบทสนทนาต่อและกดปุ่มในเมนู
+Advances dialogue without selecting choices.	อ่านบทสนทนาต่อโดยไม่เลือกตัวเลือก
+Navigate the interface.	เลื่อนไปมาในเมนู
+Accesses the game menu.	เปิดเมนูเกม
+Skips dialogue while held down.	กดค้างเพื่อข้ามบทสนทนา
+Toggles dialogue skipping.	เปิด/ปิดการข้ามบทสนทนา
+Shows the log.	เปิดบันทึกบทสนทนา
+Rolls forward to later dialogue.	เลื่อนไปยังบทสนทนาถัดไป
+Hides the user interface.	ซ่อนเมนูและกล่องข้อความ
+Takes a screenshot.	ถ่ายภาพหน้าจอ
+!Toggles assistive {a=https://www.renpy.org/l/voicing}self-voicing{/a}.	<th>เปิด/ปิด</th>{a=https://www.renpy.org/l/voicing}<th>เสียงอ่านข้อความ</th>{/a}<th>ช่วยเหลือ</th>
+Opens the accessibility menu.	เปิดเมนูการช่วยการเข้าถึง
+Calibrate	ปรับเทียบ
+YES	ใช่
+NO	ไม่
+SKIPPING...	กำลังข้าม...
+[[IMAGE LOCKED]	[[ยังไม่ปลดล็อกภาพ]
+JUMP EPISODE	เลือกตอน
+EPISODE 1: IRA	ตอนที่ 1: อีรา
+EPISODE 2: MARINA	ตอนที่ 2: มารีนา
+EPISODE 3: ASYA	ตอนที่ 3: อาสยา
+Back	ย้อนกลับ
+Skip	ข้าม
+Auto	อัตโนมัติ
+Menu	เมนู
+Are you sure?	แน่ใจไหม?
+Are you sure you want to begin skipping?	ต้องการเริ่มข้ามบทสนทนาใช่ไหม?
+Are you sure you want to delete this save?	ต้องการลบเซฟนี้ใช่ไหม?
+Are you sure you want to end the replay?	ต้องการจบการเล่นซ้ำใช่ไหม?
+Are you sure you want to overwrite your save?	ต้องการเซฟทับช่องนี้ใช่ไหม?
+Are you sure you want to quit?	ต้องการออกจากเกมใช่ไหม?
+Are you sure you want to return to the main menu?\nThis will lose unsaved progress.	ต้องการกลับไปหน้าแรกใช่ไหม?\nความคืบหน้าที่ยังไม่ได้เซฟจะหายไป
+Are you sure you want to skip to the next choice?	ต้องการข้ามไปยังตัวเลือกถัดไปใช่ไหม?
+Are you sure you want to skip unseen dialogue to the next choice?	ต้องการข้ามบทสนทนาที่ยังไม่อ่านไปยังตัวเลือกถัดไปใช่ไหม?
+Loading will lose unsaved progress.\nAre you sure you want to do this?	ถ้าโหลด ความคืบหน้าที่ยังไม่ได้เซฟจะหายไป\nต้องการโหลดใช่ไหม?
+!Quick save complete.	เซฟด่วนเรียบร้อย
+!Saved screenshot as %s.	บันทึกภาพหน้าจอไว้ที่ %s แล้ว
+!Failed to save screenshot as %s.	บันทึกภาพหน้าจอไปที่ %s ไม่สำเร็จ
+!Self-voicing disabled.	ปิดเสียงอ่านข้อความแล้ว
+!Self-voicing enabled. Press 'v' to disable.	เปิดเสียงอ่านข้อความแล้ว กด v เพื่อปิด
+!Clipboard voicing enabled. Press 'shift+C' to disable.	เปิดการอ่านผ่านคลิปบอร์ดแล้ว กด shift+C เพื่อปิด
+!{#weekday}Monday	วันจันทร์
+!{#weekday}Tuesday	วันอังคาร
+!{#weekday}Wednesday	วันพุธ
+!{#weekday}Thursday	วันพฤหัสบดี
+!{#weekday}Friday	วันศุกร์
+!{#weekday}Saturday	วันเสาร์
+!{#weekday}Sunday	วันอาทิตย์
+!{#month}January	มกราคม
+!{#month}February	กุมภาพันธ์
+!{#month}March	มีนาคม
+!{#month}April	เมษายน
+!{#month}May	พฤษภาคม
+!{#month}June	มิถุนายน
+!{#month}July	กรกฎาคม
+!{#month}August	สิงหาคม
+!{#month}September	กันยายน
+!{#month}October	ตุลาคม
+!{#month}November	พฤศจิกายน
+!{#month}December	ธันวาคม
+!{size=+10}STORY, ART, GAME:{/size} \nFerry (Nopanamaman) \n\n{size=+10}ROYALTY-FREE MUSIC BY:{/size} \nAbstraction (sourced from itch.io) \nKirk Osamayo (sourced from Free Music Archive) \nOleg Mazur (sourced from Free Music Archive) \nJulia Felix (sourced from Free Music Archive) \nWELC0MEИ0 (sourced from Free Music Archive) \n\n{size=+10}INTRO THEME:{/size} \nOut of Love (Instrumental Version) by SCENE\n\n{size=+10}CREDITS THEME:{/size} \nGolf by Jay Varton\n\n{size=+10}VOICE:{/size} \nВоробушек\n\n{size=+10}BETA TESTING, PROOFREADING:{/size} \nAda Adorabbbit, Chives5000, DripMC (Corrode), Воробушек, Some Guy TM	{size=+10}<th>เนื้อเรื่อง ภาพ และเกม:</th>{/size} \nFerry (Nopanamaman) \n\n{size=+10}<th>เพลงปลอดค่าลิขสิทธิ์โดย:</th>{/size} \nAbstraction (<th>จาก</th> itch.io) \nKirk Osamayo (<th>จาก</th> Free Music Archive) \nOleg Mazur (<th>จาก</th> Free Music Archive) \nJulia Felix (<th>จาก</th> Free Music Archive) \nWELC0MEИ0 (<th>จาก</th> Free Music Archive) \n\n{size=+10}<th>เพลงเปิด:</th>{/size} \nOut of Love (Instrumental Version) by SCENE\n\n{size=+10}<th>เพลงปิด:</th>{/size} \nGolf by Jay Varton\n\n{size=+10}<th>เสียงพากย์:</th>{/size} \nВоробушек\n\n{size=+10}<th>ทดสอบเกมและพิสูจน์อักษร:</th>{/size} \nAda Adorabbbit, Chives5000, DripMC (Corrode), Воробушек, Some Guy TM

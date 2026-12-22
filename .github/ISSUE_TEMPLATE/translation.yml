@@ -1,0 +1,19 @@
+name: คำแปลหรือบั๊ก / Translation or bug
+description: แจ้งคำแปลที่แปลก หรือปัญหาในเกม
+body:
+  - type: textarea
+    id: text
+    attributes:
+      label: ข้อความในเกม หรือภาพหน้าจอ / Text from the game, or a screenshot
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: ปัญหาคืออะไร และควรเป็นยังไง / What is wrong, and what should it be?
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: อยู่ตอนไหนของเกม / Where in the game?

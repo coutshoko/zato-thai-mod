@@ -1,0 +1,6 @@
+# private: extracted game files, old versions, python environment
+local/
+# made by tools/build.py
+dist/
+__pycache__/
+*.rpyc
